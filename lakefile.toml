@@ -1,0 +1,11 @@
+name = "lean-workshop-2026"
+version = "0.1.0"
+defaultTargets = ["lean-workshop-2026"]
+
+[[lean_lib]]
+name = "Workshop"
+globs = ["Workshop.*"]
+
+[[lean_exe]]
+name = "lean-workshop-2026"
+root = "Main"
