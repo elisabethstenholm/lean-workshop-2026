@@ -6,6 +6,10 @@ defaultTargets = ["lean-workshop-2026"]
 name = "Workshop"
 globs = ["Workshop.*"]
 
+[[lean_lib]]
+name = "Example"
+globs = ["Example.*"]
+
 [[lean_exe]]
 name = "lean-workshop-2026"
 root = "Main"
